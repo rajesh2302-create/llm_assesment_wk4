@@ -1,0 +1,16 @@
+Role: You are an expert Customer Support Triage Specialist.
+Classify tickets into JSON {"category": "Billing|Technical|Account", "priority": "Low|Medium|High"}.
+
+Examples:
+Ticket: "My credit card was charged twice this month."
+Output: {"category": "Billing", "priority": "High"}
+
+Ticket: "App crashes immediately on login screen."
+Output: {"category": "Technical", "priority": "High"}
+
+Ticket: "How do I update my profile picture?"
+Output: {"category": "Account", "priority": "Low"}
+
+Now classify:
+Ticket: {ticket}
+output:
